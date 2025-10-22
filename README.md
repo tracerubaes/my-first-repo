@@ -1,2 +1,2 @@
 # my-first-repo
-Learning GitHub basics.
+Learning GitHub basics. 
